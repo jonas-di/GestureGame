@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:ssp_extreme/shared/data/gesture_class.dart';
+import 'package:ssp_extreme/shared/theme/colors.dart';
 import 'package:ssp_extreme/shared/theme/styled_text.dart';
-import 'package:ssp_extreme/shared/theme/theme.dart';
 
 class DisplayedGesture extends StatelessWidget {
   final Gesture gesture;
@@ -14,7 +14,7 @@ class DisplayedGesture extends StatelessWidget {
         Container(
           margin: const EdgeInsetsGeometry.all(14),
           padding: const EdgeInsetsGeometry.all(14),
-          color: AppColor.primaryAccentTwo,
+          color: AppColor.primaryLight,
           child: StyledHeading(gesture.name),
         ),
         Row(
@@ -23,7 +23,7 @@ class DisplayedGesture extends StatelessWidget {
             Container(
               width: 150,
               padding: EdgeInsetsGeometry.all(10),
-              color: AppColor.primaryAccentTwo,
+              color: AppColor.primaryLight,
               child: ListView.builder(
                 shrinkWrap: true,
                 itemCount: gesture.winningMatchups.length,
@@ -35,7 +35,7 @@ class DisplayedGesture extends StatelessWidget {
             Container(
               width: 150,
               padding: EdgeInsetsGeometry.all(10),
-              color: AppColor.primaryAccentTwo,
+              color: AppColor.primaryLight,
               child: ListView.builder(
                 shrinkWrap: true,
                 itemCount: gesture.losingMatchups.length,
@@ -56,6 +56,6 @@ class DebugColumn extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return Container(color: AppColor.primaryAccentTwo, child: Text('debug'));
+    return Container(color: AppColor.primaryLight, child: Text('debug'));
   }
 }

@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:ssp_extreme/shared/theme/theme.dart';
+import 'package:ssp_extreme/shared/theme/colors.dart';
 
 class Panel extends StatelessWidget {
   final Widget displayOutput;
@@ -12,12 +12,12 @@ class Panel extends StatelessWidget {
       child: Stack(
         alignment: Alignment.center,
         children: [
-          SizedBox(height: 1.6, child: Container(color: AppColor.textColor)),
+          SizedBox(height: 1.6, child: Container(color: AppColor.text)),
           Container(
             padding: const EdgeInsets.all(15),
             decoration: BoxDecoration(
-              color: AppColor.primaryAccentTwo,
-              border: Border.all(color: AppColor.textColor, width: 1.6),
+              color: AppColor.primaryLight,
+              border: Border.all(color: AppColor.text, width: 1.6),
             ),
             child: displayOutput,
           ),

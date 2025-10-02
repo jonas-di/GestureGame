@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:ssp_extreme/shared/data/data.dart';
+import 'package:ssp_extreme/shared/theme/colors.dart';
 
 import 'package:ssp_extreme/shared/theme/styled_text.dart';
-import 'package:ssp_extreme/shared/theme/theme.dart';
 import '../../../shared/data/gesture_class.dart';
 
 class InventorylistCard extends StatelessWidget {
@@ -41,7 +41,7 @@ class InventorylistCard extends StatelessWidget {
                     //image gets greyed out, when selected
                     colorFilter: inventoryList.contains(gesture)
                         ? ColorFilter.mode(
-                            AppColor.primaryAccentTwo.withAlpha(alpha + 20),
+                            AppColor.primaryLight.withAlpha(alpha + 20),
                             BlendMode.color,
                           )
                         : null,
@@ -57,7 +57,7 @@ class InventorylistCard extends StatelessWidget {
                   Icons.info,
                   //icon with lower transparency, when selected
                   color: inventoryList.contains(gesture)
-                      ? AppColor.textColor.withAlpha(100)
+                      ? AppColor.text.withAlpha(100)
                       : AppColor.gestureColor[gesture.name]![0],
                   size: 30,
                 ),

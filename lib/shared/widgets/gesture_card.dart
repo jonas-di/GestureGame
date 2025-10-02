@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:ssp_extreme/shared/data/gesture_class.dart';
+import 'package:ssp_extreme/shared/theme/colors.dart';
 import 'package:ssp_extreme/shared/theme/styled_text.dart';
-import 'package:ssp_extreme/shared/theme/theme.dart';
 import 'package:ssp_extreme/shared/widgets/gesture_card_style.dart';
 
 class GestureCard extends StatelessWidget {
@@ -32,7 +32,7 @@ class GestureCard extends StatelessWidget {
         decoration: BoxDecoration(
           //changes the color, when Card gets selected by the player in Game
           color: state.cardColor,
-          border: Border.all(width: 1.2, color: AppColor.primaryAccent),
+          border: Border.all(width: 1.2, color: AppColor.primary),
         ),
         child: state.isEmpty
             ? null
@@ -55,7 +55,7 @@ class GestureCard extends StatelessWidget {
                             ),
                             //image gets greyed out, when selected
                             colorFilter: ColorFilter.mode(
-                              AppColor.primaryAccentTwo,
+                              AppColor.primaryLight,
                               BlendMode.color,
                             ),
                           ),
@@ -88,7 +88,7 @@ class GestureCard extends StatelessWidget {
                     Positioned(
                       right: 5,
                       top: 5,
-                      child: Icon(Icons.close, color: AppColor.highlightColor),
+                      child: Icon(Icons.close, color: AppColor.error),
                     ),
                 ],
               ),

@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:ssp_extreme/screens/cheatsheet/widgets/displayed_gesture.dart';
 import 'package:ssp_extreme/shared/data/data.dart';
+import 'package:ssp_extreme/shared/theme/colors.dart';
 import 'dart:math';
 import 'package:ssp_extreme/shared/theme/styled_text.dart';
-import 'package:ssp_extreme/shared/theme/theme.dart';
 
 class CheatsheetScreen extends StatefulWidget {
   const CheatsheetScreen({super.key});
@@ -70,7 +70,7 @@ class _CheatsheetScreenState extends State<CheatsheetScreen> {
               },
               child: Container(
                 //Container for circular Slider
-                color: AppColor.primaryAccentTwo,
+                color: AppColor.primaryLight,
                 margin: const EdgeInsetsGeometry.all(14),
                 padding: const EdgeInsetsGeometry.all(14),
                 child: Stack(

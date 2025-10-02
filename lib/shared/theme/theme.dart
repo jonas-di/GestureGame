@@ -1,79 +1,57 @@
 import 'package:flutter/material.dart';
+import 'package:ssp_extreme/shared/theme/colors.dart';
 
-class AppColor {
-  //colors
-  static const Color primaryColor = Color.fromRGBO(70, 175, 137, 1.0);
-  static const Color primaryAccent = Color.fromRGBO(115, 200, 161, 1.0);
-  static const Color primaryAccentTwo = Color.fromRGBO(139, 215, 185, 1.0);
-  static const Color secondaryColor = Color.fromRGBO(229, 185, 63, 1.0);
-  static const Color secondaryAccent = Color.fromRGBO(232, 201, 100, 1.0);
-  static const Color titleColor = Color.fromRGBO(220, 220, 220, 1.0);
-  static const Color textColor = Color.fromRGBO(0, 0, 0, 1.0);
-  static const Color selectedColor = Color.fromARGB(255, 11, 255, 11);
-  static const Color highlightColor = Color.fromRGBO(230, 10, 10, 1.0);
-  static Map<String, List<Color>> gestureColor = {
-    //colors for Gestures as a list
-    // [0] = color for circle ,[1] = color for text
-    "Sponge": [const Color(0xfffa6965), const Color(0xff582F41)],
-    "Wolf": [const Color(0xff8c6545), const Color(0xff635749)],
-    "Tree": [const Color(0xff4ca81c), const Color(0xff59453B)],
-    "Human": [const Color(0xfffe663d), const Color(0xff8B6C58)],
-    "Snake": [const Color(0xfff3cc36), const Color(0xff476F40)],
-    "Scissors": [const Color(0xfffe9a2a), const Color(0xff796655)],
-    "Fire": [const Color(0xfffffe39), const Color(0xffCAB47B)],
-    "Rock": [const Color(0xffc8c72e), const Color(0xff416646)],
-    "Gun": [const Color(0xff999997), const Color(0xff3B3B3B)],
-    "Lightning": [const Color(0xfffdc0fe), const Color(0xff9C9399)],
-    "Devil": [const Color(0xffb637f5), const Color(0xff622E4C)],
-    "Dragon": [const Color(0xffd34014), const Color(0xff2B2B2B)],
-    "Water": [const Color(0xff4299fa), const Color(0xff36444D)],
-    "Air": [const Color(0xffa2fcfc), const Color(0xff8CA0A0)],
-    "Paper": [const Color(0xffff9dfd), const Color(0xff574B55)],
-  };
+class AppRadius {
+  // constant values for widget wich round dges
+  static BorderRadius small = const BorderRadius.all(Radius.circular(4));
+  static BorderRadius medium = const BorderRadius.all(Radius.circular(8));
+}
+
+class AppPadding {
+  //constant values for widgets with padding und margin
+  static EdgeInsets small = const EdgeInsets.all(4);
+  static EdgeInsets medium = const EdgeInsets.all(8);
+  static EdgeInsets large = const EdgeInsets.all(16);
 }
 
 ThemeData primaryTheme = ThemeData(
-  //seed color
+  //App color form seed or primary Color
   colorScheme: ColorScheme.fromSeed(
-    seedColor: AppColor.primaryColor,
-    brightness: Brightness.light,
-    surface: AppColor.primaryAccent,
+    seedColor: AppColor.primary,
+    brightness: Brightness.dark,
+    surface: AppColor.background,
   ),
-
-  // scaffolding
-  //scaffoldBackgroundColor: AppColor.primaryAccent,
 
   // app bar
   appBarTheme: AppBarTheme(
-    backgroundColor: AppColor.primaryColor,
-    foregroundColor: AppColor.titleColor,
+    backgroundColor: AppColor.primary,
+    foregroundColor: AppColor.title,
     surfaceTintColor: Colors.transparent,
     centerTitle: true,
   ),
 
   textTheme: TextTheme(
-    bodyMedium: TextStyle(
-      color: AppColor.textColor,
-      fontSize: 16,
-      letterSpacing: 1,
-    ),
+    //dark text for light Background
+    bodyMedium: TextStyle(color: AppColor.text, fontSize: 16, letterSpacing: 1),
 
     headlineMedium: TextStyle(
-      color: AppColor.textColor,
+      color: AppColor.text,
       fontWeight: FontWeight.bold,
       fontSize: 18,
       letterSpacing: 1,
     ),
 
     titleMedium: TextStyle(
-      color: AppColor.titleColor,
+      //light text for dark background
+      color: AppColor.title,
       fontWeight: FontWeight.bold,
       fontSize: 20,
       letterSpacing: 2,
     ),
 
     displayLarge: TextStyle(
-      color: AppColor.highlightColor,
+      //text to display current score
+      color: AppColor.error,
       fontWeight: FontWeight.bold,
       fontSize: 60,
     ),
@@ -81,8 +59,9 @@ ThemeData primaryTheme = ThemeData(
 
   //Card Theme
   cardTheme: CardThemeData(
-    color: AppColor.primaryAccentTwo,
+    color: AppColor.primary,
     surfaceTintColor: Colors.transparent,
-    shape: ContinuousRectangleBorder(),
+    margin: AppPadding.large,
+    shape: RoundedRectangleBorder(borderRadius: AppRadius.medium),
   ),
 );

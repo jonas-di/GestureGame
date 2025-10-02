@@ -53,7 +53,7 @@ class StyledTitle extends StatelessWidget {
   }
 }
 
-//Textwidget Syled like a Dotmatrik Scoreboard
+//Textwidget to Display store
 class StyledScoreboard extends StatelessWidget {
   const StyledScoreboard(this.text, {super.key});
 
@@ -64,10 +64,7 @@ class StyledScoreboard extends StatelessWidget {
     return Text(
       text,
       textAlign: TextAlign.center,
-      textHeightBehavior: TextHeightBehavior(
-        //applyHeightToFirstAscent: false,
-        applyHeightToLastDescent: false,
-      ),
+      textHeightBehavior: TextHeightBehavior(applyHeightToLastDescent: false),
       style: GoogleFonts.handjet(
         textStyle: Theme.of(context).textTheme.displayLarge,
       ),

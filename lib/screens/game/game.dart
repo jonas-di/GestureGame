@@ -9,8 +9,8 @@ import 'package:ssp_extreme/screens/game/widgets/panel.dart';
 //shared folder
 import 'package:ssp_extreme/shared/data/data.dart';
 import 'package:ssp_extreme/shared/data/gesture_class.dart';
+import 'package:ssp_extreme/shared/theme/colors.dart';
 import 'package:ssp_extreme/shared/theme/styled_text.dart';
-import 'package:ssp_extreme/shared/theme/theme.dart';
 import 'package:ssp_extreme/shared/widgets/player_inventory.dart';
 
 class GameScreen extends StatefulWidget {
@@ -123,10 +123,7 @@ class _GameScreenState extends State<GameScreen> {
             //Top Part: Opponent Inventory
             children: [
               OpponentInventory(gestureList: gamedata.computerInventory),
-              SizedBox(
-                height: 1.6,
-                child: Container(color: AppColor.textColor),
-              ),
+              SizedBox(height: 1.6, child: Container(color: AppColor.text)),
             ],
           ),
 

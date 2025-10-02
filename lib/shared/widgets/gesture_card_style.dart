@@ -1,27 +1,15 @@
 import 'dart:ui';
-import 'package:ssp_extreme/shared/theme/theme.dart';
+import 'package:ssp_extreme/shared/theme/colors.dart';
 
 enum GestureCardStyle {
-  normal(
-    cardColor: AppColor.primaryAccentTwo,
-    isCloseIcon: false,
-    isEmpty: false,
-  ),
-  selected(
-    cardColor: AppColor.highlightColor,
-    isCloseIcon: false,
-    isEmpty: false,
-  ),
+  normal(cardColor: AppColor.primaryLight, isCloseIcon: false, isEmpty: false),
+  selected(cardColor: AppColor.error, isCloseIcon: false, isEmpty: false),
   withCloseIcon(
-    cardColor: AppColor.primaryAccentTwo,
+    cardColor: AppColor.primaryLight,
     isCloseIcon: true,
     isEmpty: false,
   ),
-  empty(
-    cardColor: AppColor.primaryAccentTwo,
-    isCloseIcon: false,
-    isEmpty: true,
-  );
+  empty(cardColor: AppColor.primaryLight, isCloseIcon: false, isEmpty: true);
 
   final Color cardColor;
   final bool isCloseIcon;
