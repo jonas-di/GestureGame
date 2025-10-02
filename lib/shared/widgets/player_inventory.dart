@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:ssp_extreme/shared/data/gesture_class.dart';
+import 'package:ssp_extreme/shared/theme/colors.dart';
 import 'package:ssp_extreme/shared/theme/styled_text.dart';
-import 'package:ssp_extreme/shared/theme/theme.dart';
 import 'package:ssp_extreme/shared/widgets/gesture_card.dart';
 import 'package:ssp_extreme/shared/widgets/gesture_card_style.dart';
 
@@ -51,12 +51,12 @@ class PlayerInventory extends StatelessWidget {
   Widget build(BuildContext context) {
     return Column(
       children: [
-        SizedBox(height: 2, child: Container(color: AppColor.primaryColor)),
-        SizedBox(height: 1.6, child: Container(color: AppColor.textColor)),
-        SizedBox(height: 5, child: Container(color: AppColor.primaryAccent)),
+        SizedBox(height: 2, child: Container(color: AppColor.background)),
+        SizedBox(height: 1.6, child: Container(color: AppColor.text)),
+        SizedBox(height: 5, child: Container(color: AppColor.primary)),
         StyledHeading('Your inventory:'),
         Container(
-          color: AppColor.primaryAccentTwo,
+          color: AppColor.primaryLight,
           margin: const EdgeInsets.fromLTRB(5, 5, 5, 30),
           child: Table(
             defaultVerticalAlignment: TableCellVerticalAlignment.middle,

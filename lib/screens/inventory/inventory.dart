@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:ssp_extreme/screens/cheatsheet/cheatsheet.dart';
+import 'package:ssp_extreme/shared/theme/colors.dart';
 import 'package:ssp_extreme/shared/widgets/player_inventory.dart';
 import 'package:ssp_extreme/screens/inventory/widgets/inventory_list_card.dart';
 import 'package:ssp_extreme/shared/theme/styled_text.dart';
-import 'package:ssp_extreme/shared/theme/theme.dart';
 import 'package:ssp_extreme/shared/data/data.dart';
 import '../../shared/data/gesture_class.dart';
 
@@ -42,7 +42,7 @@ class _InventoryScreenState extends State<InventoryScreen> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: AppColor.primaryAccent,
+      backgroundColor: AppColor.primary,
       appBar: AppBar(
         leading: IconButton(
           icon: Icon(Icons.arrow_back),

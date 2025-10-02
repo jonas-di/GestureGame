@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
+import 'package:ssp_extreme/shared/theme/colors.dart';
 
 import 'package:ssp_extreme/shared/theme/styled_text.dart';
-import 'package:ssp_extreme/shared/theme/theme.dart';
 
 class Score extends StatelessWidget {
   //simple Scoreboard, that displays the score for one Player
@@ -18,8 +18,8 @@ class Score extends StatelessWidget {
       margin: const EdgeInsets.all(5),
       alignment: Alignment.center,
       decoration: BoxDecoration(
-        color: AppColor.primaryAccentTwo,
-        border: Border.all(color: AppColor.textColor, width: 1.6),
+        color: AppColor.primaryLight,
+        border: Border.all(color: AppColor.text, width: 1.6),
       ),
       child: StyledScoreboard('$score'),
     );

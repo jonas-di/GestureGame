@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:ssp_extreme/shared/data/gesture_class.dart';
+import 'package:ssp_extreme/shared/theme/colors.dart';
 import 'package:ssp_extreme/shared/theme/styled_text.dart';
-import 'package:ssp_extreme/shared/theme/theme.dart';
 
 class OpponentInventory extends StatelessWidget {
   final List<Gesture> gestureList;
@@ -46,7 +46,7 @@ class OpponentInventory extends StatelessWidget {
   Widget build(BuildContext context) {
     return Container(
       padding: const EdgeInsetsGeometry.all(4),
-      color: AppColor.primaryAccentTwo,
+      color: AppColor.primaryLight,
       child: Table(
         children: [
           TableRow(

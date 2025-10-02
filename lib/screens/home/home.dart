@@ -6,8 +6,8 @@ import "package:ssp_extreme/screens/game/game.dart";
 import "package:ssp_extreme/screens/inventory/inventory.dart";
 import "package:ssp_extreme/screens/options/options.dart";
 import "package:ssp_extreme/shared/data/data.dart";
+import "package:ssp_extreme/shared/theme/colors.dart";
 import "package:ssp_extreme/shared/theme/styled_text.dart";
-import "package:ssp_extreme/shared/theme/theme.dart";
 import "widgets/column_buttons.dart";
 
 class HomeScreen extends StatefulWidget {
@@ -45,7 +45,7 @@ class _HomeScreenState extends State<HomeScreen> {
                     horizontal: 20,
                     vertical: 10,
                   ),
-                  decoration: BoxDecoration(color: AppColor.primaryAccent),
+                  decoration: BoxDecoration(color: AppColor.primary),
                   child: Column(
                     children: [
                       StyledHeading("Stone Paper Scissors"),
